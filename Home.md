@@ -5,3 +5,7 @@ Genmymodel: [Diagrama de clases: Streaming](https://app.genmymodel.com/api/proje
 > * **Atributos**: `nombre, logo, descripcion`
 > * **Relaciones**: Se relaciona con `Canal` y `Streamer` de uno a muchos, ambos tiene una relacion de compocision hacia `Plataforma`
 
+### Class `Canal`
+> * **Atributos**: `nombre, baner, nombreStreamer, descripcion`
+> * **Relaciones**: Se relaciona con `Streamer` de uno a muchos de compocisión, de agregacion hacia `Plataforma` y agregación de `Stream` hacia `Canal`
+
